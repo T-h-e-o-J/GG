@@ -1,7 +1,22 @@
 const form = document.querySelector('#quote-form');
 
-form.addEventListener('submit', (event) => {
+if (form) {
   const button = form.querySelector('button[type="submit"]');
-  button.disabled = true;
-  button.textContent = 'Sending...';
-});
+  const status = document.createElement('p');
+  status.className = 'form-status';
+  status.setAttribute('aria-live', 'polite');
+
+  if (button) {
+    button.parentNode.insertBefore(status, button.nextSibling);
+
+    button.addEventListener('click', () => {
+      if (!form.reportValidity()) {
+        return;
+      }
+
+      button.disabled = true;
+      button.innerHTML = 'Sending...';
+      status.textContent = 'Preparing your quote…';
+    });
+  }
+}

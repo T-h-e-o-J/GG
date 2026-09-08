@@ -1,6 +1,3 @@
-import { inject } from "@vercel/analytics";
-inject();
-
 const form = document.querySelector('#quote-form');
 
 if (form) {

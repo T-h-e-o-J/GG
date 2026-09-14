@@ -476,10 +476,53 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .home-page .button-dark { background: #4bbd68; box-shadow: 0 12px 24px rgba(13, 69, 26, 0.22); }
 .home-page .button-dark:hover { background: #62d47d; }
 
+.service-areas { padding-top: 76px; }
+.service-areas .section-heading { align-items: end; }
+.areas-intro { max-width: 330px; margin: 0 0 10px; }
+.area-links { border-top: 1px solid var(--line); margin-top: 45px; }
+.area-link { align-items: center; border-bottom: 1px solid var(--line); display: grid; gap: 20px; grid-template-columns: 42px 1fr auto; padding: 22px 4px; transition: color 0.2s, padding 0.2s; }
+.area-link span { color: var(--orange); font-size: 12px; font-weight: 700; }
+.area-link strong { font-family: var(--serif); font-size: clamp(20px, 2.4vw, 30px); font-weight: 600; }
+.area-link svg { height: 20px; width: 20px; }
+.area-link:hover { color: var(--green); padding-left: 12px; }
+
+.suburb-page { background: var(--cream); }
+.suburb-page .site-header { position: relative; }
+.suburb-hero { display: grid; gap: 8%; grid-template-columns: minmax(0, 1fr) minmax(280px, 0.72fr); margin: auto; max-width: 1280px; padding: 92px 6vw 90px; }
+.suburb-hero h1 { font-family: var(--serif); font-size: clamp(52px, 7vw, 96px); letter-spacing: -0.055em; line-height: 0.94; margin: 22px 0 25px; max-width: 760px; }
+.suburb-hero h1 em, .suburb-content h2 em { color: var(--green); font-style: normal; }
+.suburb-lead { font-size: 18px; max-width: 560px; }
+.suburb-actions { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 32px; }
+.suburb-note { align-self: end; background: var(--lime); border-radius: 50% 50% 45% 45%; box-shadow: var(--shadow-soft); display: grid; min-height: 260px; padding: 48px 38px; place-content: center; position: relative; transform: rotate(4deg); }
+.suburb-note::before { border: 1px solid rgba(23, 61, 45, 0.24); border-radius: inherit; content: ''; inset: 12px; position: absolute; }
+.suburb-note strong { font-family: var(--serif); font-size: 30px; line-height: 1; max-width: 210px; position: relative; }
+.suburb-note span { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; margin-top: 14px; position: relative; text-transform: uppercase; }
+.suburb-content { background: var(--paper); display: grid; gap: 8%; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); margin: 0 auto; max-width: 1320px; padding: 90px 8%; }
+.suburb-content h2 { font-family: var(--serif); font-size: clamp(38px, 5vw, 62px); letter-spacing: -0.04em; line-height: 0.98; margin: 0 0 22px; }
+.suburb-content p { max-width: 520px; }
+.suburb-service-list { border-top: 1px solid var(--line); list-style: none; margin: 0; padding: 0; }
+.suburb-service-list li { align-items: center; border-bottom: 1px solid var(--line); display: flex; gap: 14px; padding: 17px 0; }
+.suburb-service-list svg { color: var(--orange); height: 18px; width: 18px; }
+.suburb-cta { align-items: center; background: var(--forest); color: var(--paper); display: flex; gap: 28px; justify-content: space-between; margin: 0 auto 90px; max-width: 1320px; padding: 48px 8%; }
+.suburb-cta h2 { font-family: var(--serif); font-size: clamp(30px, 4vw, 48px); line-height: 1; margin: 0; }
+.suburb-cta .button { background: var(--lime); color: var(--ink); flex: 0 0 auto; }
+.suburb-cta .button:hover { background: var(--paper); }
+
 @media (max-width: 760px) {
   .home-page .site-header { padding: 11px 12px 11px 14px; top: 12px; width: calc(100% - 24px); }
   .home-page .hero { min-height: 88svh; padding: 130px 7vw 72px; }
   .home-page .hero h1 { font-size: clamp(34px, 10vw, 58px); }
   .home-page .hero-intro { font-size: 14px; margin-top: 20px; }
   .home-page .hero-actions { align-items: center; }
+  .service-areas { padding-top: 35px; }
+  .service-areas .section-heading { display: block; }
+  .areas-intro { margin-top: 22px; }
+  .area-links { margin-top: 30px; }
+  .suburb-hero { display: block; padding: 58px 6vw 70px; }
+  .suburb-hero h1 { font-size: clamp(48px, 14vw, 66px); }
+  .suburb-lead { font-size: 16px; }
+  .suburb-note { margin: 55px auto 0; max-width: 310px; min-height: 220px; }
+  .suburb-content { display: block; padding: 68px 6vw; }
+  .suburb-content > div + div { margin-top: 48px; }
+  .suburb-cta { align-items: flex-start; flex-direction: column; margin-bottom: 55px; padding: 42px 6vw; }
 }

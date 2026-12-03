@@ -7,16 +7,19 @@ if (form) {
   status.setAttribute('aria-live', 'polite');
 
   if (button) {
+    const buttonContent = button.innerHTML;
     button.parentNode.insertBefore(status, button.nextSibling);
 
-    button.addEventListener('click', () => {
-      if (!form.reportValidity()) {
-        return;
-      }
-
+    form.addEventListener('submit', () => {
       button.disabled = true;
       button.innerHTML = 'Sending...';
       status.textContent = 'Preparing your quote…';
+    });
+
+    window.addEventListener('pageshow', () => {
+      button.disabled = false;
+      button.innerHTML = buttonContent;
+      status.textContent = '';
     });
   }
 }

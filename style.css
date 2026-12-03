@@ -208,6 +208,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .story-copy h2 em { color: var(--lime); }
 .story-copy p { max-width: 480px; }
 .story-copy .text-link { color: var(--lime); display: inline-block; margin-top: 15px; }
+.referral-message { animation: referral-bob 3s ease-in-out infinite; margin-bottom: 32px; padding-top: 58px; position: relative; }
+.referral-arrow { color: var(--green); height: 54px; left: 0; position: absolute; top: 0; width: 99px; }
+.referral-message .eyebrow { margin-bottom: 10px; }
+.referral-message h3 { color: var(--forest); font-family: var(--serif); font-size: clamp(28px, 3vw, 40px); line-height: 1.05; margin: 0 0 12px; }
+.referral-message p:last-child { margin: 0; max-width: 480px; }
+.referral-message strong { color: var(--green); }
+@keyframes referral-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 .contact { display: grid; gap: 10%; grid-template-columns: 50% 40%; padding-bottom: 130px; }
 .contact { align-items: stretch; }
 .contact-heading { display: flex; flex-direction: column; }

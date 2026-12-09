@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gooniusgardeners.vercel.app/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gooniusgardeners.vercel.app/</loc>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/back-garden-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/back-garden-after.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/hedge-path-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/hedge-path-after.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/dunedin-cleanup-preview.jpg</image:loc></image:image>
+  </url>
   <url><loc>https://gooniusgardeners.vercel.app/craft-your-garden-care.html</loc></url>
   <url><loc>https://gooniusgardeners.vercel.app/roslyn-gardeners.html</loc></url>
   <url><loc>https://gooniusgardeners.vercel.app/maori-hill-gardeners.html</loc></url>

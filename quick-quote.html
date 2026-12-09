@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <link rel="describedby" href="llms.txt" type="text/plain" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Free garden quote with Goonius Gardeners in Dunedin." />
+  <title>Free Dunedin Garden Quote | Goonius Gardeners</title>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Goonius Gardeners home">
+      <span class="brand-mark"><img src="images/logo.jpg" alt="Goonius Gardeners logo" /></span>
+      <span class="brand-name">Goonius<br /><b>Gardeners</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html#services">What we do</a>
+      <a href="index.html#story">Our story</a>
+      <a href="index.html#contact">Get a quote</a>
+    </nav>
+    <a class="header-cta" href="index.html#contact">Back to home <span class="action-icon" data-lucide="arrow-left" aria-hidden="true"></span></a>
+  </header>
+
+  <main>
+    <section class="contact section builder-page">
+      <div class="contact-heading reveal">
+        <p class="eyebrow">Dunedin garden care</p>
+        <h1>Get a free<br /><em>garden quote.</em></h1>
+        <p>Our usual rate is NZ$25 an hour. The final rate depends on the job and may be lower if you supply tools.<br /><br />Fill this in yourself or ask a browser assistant to help. Review the details before sending. A request does not book a visit.</p>
+      </div>
+      <form class="quote-form reveal reveal-delay" id="quote-form" action="https://formsubmit.co/gooniusgardeners@gmail.com" method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="_subject" value="New Goonius Gardeners enquiry" />
+        <p hidden id="draft-note" role="status">Review your details before sending. <span hidden id="draft-photos">Please reattach your garden photos.</span></p>
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_next" value="https://gooniusgardeners.vercel.app/" />
+        <label>Your name (optional)<input name="name" type="text" placeholder="e.g. Alex Smith" /></label>
+        <label>Email or phone<input required name="contact" type="text" placeholder="How should we reach you?" /></label>
+        <label>Suburb<input name="suburb" autocomplete="address-level3" placeholder="e.g. Roslyn" /></label>
+        <label>What would you like help with?<textarea name="job" required rows="3" placeholder="e.g. One-off hedge trim and green waste removal"></textarea></label>
+        <label>Tools you can supply (optional)<input name="customer_tools" placeholder="e.g. Mower and rake" /></label>
+        <label class="image-attachment">Garden photo (optional)<input type="file" name="attachment" accept="image/*" /></label>
+        <label class="privacy-consent"><input required name="privacy-consent" type="checkbox" /> <span>I have permission to provide these details and have read the <a href="index.html#privacy">privacy notice</a>.</span></label>
+        <button class="button button-dark" type="submit">Send free quote request <span class="action-icon" data-lucide="arrow-up-right" aria-hidden="true"></span></button>
+        <p class="form-note">We’ll be in touch soon. You can also call <a href="tel:02102366599">0210 236 6599</a>.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html"><span class="brand-mark"><img src="images/logo.jpg" alt="Goonius Gardeners logo" /></span><span class="brand-name">Goonius<br /><b>Gardeners</b></span></a>
+    <div class="footer-center">Dunedin garden care, by locals who care.<br /><a href="tel:02102366599">0210 236 6599</a><br /><small>&copy; 2026 Goonius Gardeners</small></div>
+    <div class="footer-links"><a href="index.html#contact">Get a quote <span class="action-icon" data-lucide="arrow-up-right" aria-hidden="true"></span></a></div>
+  </footer>
+  <script>
+    const draft = new URLSearchParams(location.hash.slice(1));
+    if (draft.has('contact') && draft.has('job')) {
+      history.replaceState(null, '', location.pathname + location.search);
+      const fields = document.getElementById('quote-form').elements;
+      fields.contact.value = draft.get('contact').slice(0, 254);
+      fields.job.value = draft.get('job').slice(0, 3000);
+      document.getElementById('draft-note').hidden = false;
+      document.getElementById('draft-photos').hidden = !draft.has('photos');
+    }
+  </script>
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

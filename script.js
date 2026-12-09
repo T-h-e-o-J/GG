@@ -23,3 +23,30 @@ if (form) {
     });
   }
 }
+
+const resultsGallery = document.querySelector('#garden-results');
+if (resultsGallery) {
+  fetch('/gallery.json').then(response => response.json()).then(pairs => {
+    for (const pair of pairs) {
+      const heading = document.createElement('h3');
+      heading.textContent = pair.title;
+      const row = document.createElement('div');
+      row.style.display = 'flex';
+      for (const stage of ['before', 'after']) {
+        const figure = document.createElement('figure');
+        figure.style.cssText = 'width:50%;margin:1rem 0';
+        const image = new Image();
+        image.src = pair[stage];
+        image.alt = pair.title + ' ' + stage;
+        image.loading = 'lazy';
+        image.style.width = '100%';
+        const caption = document.createElement('figcaption');
+        caption.textContent = stage === 'before' ? 'Before' : 'After';
+        figure.append(image, caption);
+        row.append(figure);
+      }
+      resultsGallery.append(heading, row);
+      resultsGallery.hidden = false;
+    }
+  }).catch(() => console.warn('Garden gallery unavailable'));
+}

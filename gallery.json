@@ -1,0 +1,14 @@
+[
+  {
+    "preview": "/images/back-garden-preview.jpg",
+    "after": "/images/back-garden-after.jpg",
+    "title": "Back garden clean-up",
+    "before": "/images/back-garden-before.jpg"
+  },
+  {
+    "preview": "/images/hedge-path-preview.jpg",
+    "after": "/images/hedge-path-after.jpg",
+    "title": "Hedge path tidy-up",
+    "before": "/images/hedge-path-before.jpg"
+  }
+]

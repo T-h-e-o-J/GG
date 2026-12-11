@@ -208,9 +208,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .story-copy h2 em { color: var(--lime); }
 .story-copy p { max-width: 480px; }
 .story-copy .text-link { color: var(--lime); display: inline-block; margin-top: 15px; }
-.promotions { background: #eef5db; color: var(--forest); display: grid; grid-template-columns: minmax(0, 500px) 1fr; gap: clamp(24px, 5vw, 80px); align-items: center; }
-.promotions img { width: 100%; height: auto; display: block; }
-@media (max-width: 800px) { .section.promotions { grid-template-columns: 1fr; } }
+.promotions { background: #eef5db; color: var(--forest); }
 .promotions h2 { font-size: clamp(36px, 5vw, 72px); margin: 0 0 16px; }
 .promotions p:not(.eyebrow) { max-width: 54ch; line-height: 1.6; margin: 0 0 22px; }
 .contact { display: grid; gap: 10%; grid-template-columns: 50% 40%; padding-bottom: 130px; }

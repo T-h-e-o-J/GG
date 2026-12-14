@@ -529,3 +529,20 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .suburb-content > div + div { margin-top: 48px; }
   .suburb-cta { align-items: flex-start; flex-direction: column; margin-bottom: 55px; padding: 42px 6vw; }
 }
+
+/* Keep both quote options usable on narrow screens without changing their routes. */
+#contact { scroll-margin-top: 100px; }
+#garden-tidy-ups { scroll-margin-top: 100px; }
+.contact-form-area .contact-team-gallery { margin-top: 22px; }
+.quote-form .field-help { display: block; margin-top: 6px; font-weight: 400; }
+.builder-page .contact-heading .text-link { display: inline-block; margin-top: 6px; }
+@media (max-width: 760px) {
+  .home-page .header-cta { max-width: 52%; min-height: 44px; line-height: 1.25; text-align: center; }
+  .contact-form-area .contact-team-gallery { min-height: 0; }
+  .contact-form-area .contact-team-gallery figure { flex: 0 1 27%; }
+  .contact-form-area .contact-team-gallery figure:hover { flex-basis: 27%; }
+  .builder-page { padding-top: 32px; }
+  .builder-page .contact-heading h1 { font-size: clamp(40px, 10vw, 54px); margin: 10px 0 14px; }
+  .builder-page .quote-form { margin-top: 20px; }
+  .builder-page .choice { min-height: 44px; }
+}

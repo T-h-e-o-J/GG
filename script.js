@@ -13,7 +13,7 @@ if (form) {
     form.addEventListener('submit', () => {
       button.disabled = true;
       button.innerHTML = 'Sending...';
-      status.textContent = 'Preparing your quote…';
+      status.textContent = 'Sending your enquiry…';
     });
 
     window.addEventListener('pageshow', () => {

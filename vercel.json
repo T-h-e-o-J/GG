@@ -3,5 +3,10 @@
     "api/mcp.js": {
       "includeFiles": "images/*-preview.jpg"
     }
+  },
+  "git": {
+    "deploymentEnabled": {
+      "quote-flow-audit-preview": false
+    }
   }
 }

@@ -52,5 +52,10 @@
       "destination": "/garden-maintenance-dunedin",
       "permanent": true
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "quote-flow-audit-preview": false
+    }
+  }
 }

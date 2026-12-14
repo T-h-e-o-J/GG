@@ -613,3 +613,27 @@ summary:focus-visible, .service-menu a:focus-visible { outline: 3px solid curren
   .home-page .contact-team-gallery figure { flex-basis: 23vw; }
   .home-page .contact > * { min-width: 0; }
 }
+
+/* Keep both quote options usable on narrow screens without changing their routes. */
+#contact { scroll-margin-top: 100px; }
+#garden-tidy-ups { scroll-margin-top: 100px; }
+.contact-form-area .contact-team-gallery { margin-top: 22px; }
+.quote-form .field-help { display: block; margin-top: 6px; font-weight: 400; }
+.builder-page .contact-heading .text-link { display: inline-block; margin-top: 6px; }
+@media (max-width: 760px) {
+  .home-page .header-cta { max-width: 52%; min-height: 44px; line-height: 1.25; text-align: center; }
+  .contact-form-area .contact-team-gallery { min-height: 0; }
+  .contact-form-area .contact-team-gallery figure { flex: 0 1 27%; }
+  .contact-form-area .contact-team-gallery figure:hover { flex-basis: 27%; }
+  .builder-page { padding-top: 32px; }
+  .builder-page .contact-heading h1 { font-size: clamp(40px, 10vw, 54px); margin: 10px 0 14px; }
+  .builder-page .quote-form { margin-top: 20px; }
+  .builder-page .choice { min-height: 44px; }
+}
+
+
+.service-detail-links a { color: var(--green); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) {
+  .home-page .header-cta { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; }
+  .home-page .header-cta .action-icon { flex-shrink: 0; }
+}

@@ -3,5 +3,54 @@
     "api/mcp.js": {
       "includeFiles": "images/*-preview.jpg"
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/garden-clean-up-dunedin",
+      "destination": "/garden-clean-up-dunedin.html"
+    },
+    {
+      "source": "/lawn-mowing-dunedin",
+      "destination": "/lawn-mowing-dunedin.html"
+    },
+    {
+      "source": "/hedge-trimming-dunedin",
+      "destination": "/hedge-trimming-dunedin.html"
+    },
+    {
+      "source": "/weeding-services-dunedin",
+      "destination": "/weeding-services-dunedin.html"
+    },
+    {
+      "source": "/garden-maintenance-dunedin",
+      "destination": "/garden-maintenance-dunedin.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/garden-clean-up-dunedin.html",
+      "destination": "/garden-clean-up-dunedin",
+      "permanent": true
+    },
+    {
+      "source": "/lawn-mowing-dunedin.html",
+      "destination": "/lawn-mowing-dunedin",
+      "permanent": true
+    },
+    {
+      "source": "/hedge-trimming-dunedin.html",
+      "destination": "/hedge-trimming-dunedin",
+      "permanent": true
+    },
+    {
+      "source": "/weeding-services-dunedin.html",
+      "destination": "/weeding-services-dunedin",
+      "permanent": true
+    },
+    {
+      "source": "/garden-maintenance-dunedin.html",
+      "destination": "/garden-maintenance-dunedin",
+      "permanent": true
+    }
+  ]
 }

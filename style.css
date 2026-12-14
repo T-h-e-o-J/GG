@@ -529,3 +529,87 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .suburb-content > div + div { margin-top: 48px; }
   .suburb-cta { align-items: flex-start; flex-direction: column; margin-bottom: 55px; padding: 42px 6vw; }
 }
+
+/* Shared service navigation */
+.nav-links { align-items: center; }
+.service-menu { position: relative; font-size: 14px; font-weight: 700; }
+.home-page .service-menu { color: white; }
+summary { cursor: pointer; }
+summary:focus-visible, .service-menu a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.service-menu > div {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(245px, 90vw);
+  padding: 10px;
+  border-radius: 18px;
+  background: var(--paper);
+  box-shadow: var(--shadow-strong);
+  max-height: 70vh;
+  overflow: auto;
+}
+.site-header .service-menu a { display: block; color: var(--forest); padding: 12px; border-radius: 10px; }
+.site-header .service-menu a:hover { background: var(--lime); color: var(--forest); }
+.service-card a, .suburb-service-list a, .care-row a, .service-page main nav a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+@media (max-width: 880px) {
+  .site-header .nav-links { display: flex; margin: auto; }
+  .nav-links > a { display: none; }
+  .service-menu summary { font-size: 13px; padding: 12px 2px; }
+}
+@media (max-width: 460px) {
+  .site-header .brand-name { display: none; }
+  .site-header .header-cta .action-icon { display: none; }
+  .service-menu { position: static; }
+}
+
+/* Service pages */
+.service-page .suburb-hero, .care-row, .process, .service-page .contact {
+  margin: auto;
+  max-width: 1320px;
+  padding: clamp(44px, 6vw, 84px) 6vw;
+}
+.service-page .suburb-hero, .care-row {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 6%;
+}
+.service-page .suburb-hero { align-items: center; }
+.service-page main nav { font-size: 14px; font-weight: bold; }
+.service-page .suburb-hero h1 { font-size: clamp(42px, 6vw, 82px); }
+.service-page h1 em { display: block; }
+.comparison { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.comparison img { width: 100%; height: auto; border-radius: 16px; box-shadow: var(--shadow-soft); }
+.comparison figcaption { grid-column: 1/-1; text-align: center; font-size: 14px; margin-top: 8px; }
+.care-row { border-top: 1px solid var(--line); line-height: 1.65; }
+.service-page main h2 { font: 600 clamp(34px, 4vw, 56px)/1.05 var(--serif); letter-spacing: -.04em; margin: 0 0 24px; }
+.care-row h3 { font: 600 23px/1.2 var(--serif); margin: 30px 0 8px; }
+.care-list h3 { margin-top: 0; }
+.care-list p { margin: 0; }
+.care-list div + div, .questions details { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 18px; }
+.questions summary { font-size: 18px; font-weight: bold; }
+.process { background: var(--forest); color: var(--paper); border-radius: 36px; }
+.process .eyebrow { color: var(--lime); }
+.process ol { display: grid; grid-template-columns: repeat(3,1fr); gap: 34px; list-style: none; padding: 0; counter-reset: steps; }
+.process li::before { counter-increment: steps; content: counter(steps,decimal-leading-zero); display: block; color: var(--lime); font: 600 32px var(--serif); margin-bottom: 12px; }
+.service-page .contact { background: var(--sage); border-radius: 36px; grid-template-columns: 40% 54%; gap: 6%; }
+.service-page .quote-form :is(input, textarea) { font-size: 16px; }
+.service-page .contact-form-area, .service-page .quote-form { min-width: 0; }
+@media (max-width: 760px) {
+  .service-page .suburb-hero, .care-row, .process ol, .service-page .contact { display: grid; grid-template-columns: minmax(0,1fr); gap: 32px; }
+  .service-page .suburb-hero h1 { font-size: clamp(39px, 12vw, 64px); }
+  .comparison { max-width: 440px; margin: auto; }
+}
+.service-page .suburb-actions { align-items: center; }
+.service-page .contact-heading a { align-self: flex-start; }
+.service-page .suburb-hero h1 { font-size: clamp(36px, 5vw, 68px); }
+@media (max-width: 760px) {
+  .service-page .suburb-hero h1 { font-size: clamp(33px, 10vw, 62px); }
+}
+@media (max-width: 380px) {
+  .home-page .contact-team-gallery figure { flex-basis: 23vw; }
+  .home-page .contact > * { min-width: 0; }
+}

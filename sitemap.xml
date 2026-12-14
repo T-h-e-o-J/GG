@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gooniusgardeners.vercel.app/</loc>
   </url>
@@ -10,7 +11,29 @@
   <url><loc>https://gooniusgardeners.vercel.app/mornington-gardeners.html</loc></url>
   <url><loc>https://gooniusgardeners.vercel.app/ross-creek-gardeners.html</loc></url>
   <url><loc>https://gooniusgardeners.vercel.app/quick-quote.html</loc></url>
-  <url><loc>https://gooniusgardeners.vercel.app/garden-tidy-ups-dunedin.html</loc></url>
-  <url><loc>https://gooniusgardeners.vercel.app/lawn-mowing-dunedin.html</loc></url>
-  <url><loc>https://gooniusgardeners.vercel.app/hedge-trimming-dunedin.html</loc></url>
+  <url>
+    <loc>https://gooniusgardeners.vercel.app/garden-clean-up-dunedin</loc>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/back-garden-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/back-garden-after.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gooniusgardeners.vercel.app/lawn-mowing-dunedin</loc>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/back-garden-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/back-garden-after.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gooniusgardeners.vercel.app/hedge-trimming-dunedin</loc>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/hedge-path-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/hedge-path-after.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gooniusgardeners.vercel.app/weeding-services-dunedin</loc>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/hedge-path-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/hedge-path-after.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gooniusgardeners.vercel.app/garden-maintenance-dunedin</loc>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/back-garden-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gooniusgardeners.vercel.app/images/back-garden-after.jpg</image:loc></image:image>
+  </url>
 </urlset>
